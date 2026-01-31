@@ -47,3 +47,8 @@ Output: 9V DC (regulated)
 # Conclusion
 
 The power supply circuit works successfully and provides a stable DC output suitable for low-power electronic applications.
+
+# Author 
+Bushramoni Neha
+Department of Computer Science and Engineering
+East West University, Dhaka, Bangladesh
